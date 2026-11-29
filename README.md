@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Hi, I'm Dhaiku" src="https://capsule-render.vercel.app/api?type=venom&height=300&text=Hi%20👋,%20I'm%20Dhaiku&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=50&color=0:001F54,25:034078,50:1282A2,75:00A6FB,100:00B4FF"/>
+<img width="100%" alt="Hi, I'm Dhaiku" src="https://capsule-render.vercel.app/api?type=venom&height=300&text=Hi%20,%20I'm%20Dhaiku&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=50&color=0:001F54,25:034078,50:1282A2,75:00A6FB,100:00B4FF"/>
 
 <a href="https://github.com/Dhaiku">
   <img alt="Typing animation" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=00BFFF&center=true&vCenter=true&width=800&height=70&lines=Learning+to+do+better.;Improving+one+step+at+a+time.;Adapting+to+new+technologies.;Building+skills+through+experience.;Still+learning.+Still+creating." />
