@@ -25,9 +25,7 @@
 - Next.js App Router with server components, server actions and middleware route protection
 - Supabase Auth + Row-Level Security, with `SECURITY DEFINER` RPCs that handle booking validation, payment states and double-booking prevention server-side
 - Zod validation on every form and server action
-
-### Highlights
-
+------------------------------------------------
 - 🥉 **3rd Place, Networking** — 12th UC ICT Congress 2026
 - HackForGov5 Regional Competition — DICT Region VII, 2026
 - Packet Capture: Beneath the Network CTF — CyberPH, 2026
@@ -43,8 +41,6 @@
 | **Security** | CTFs · Kali Linux · Network traffic analysis |
 | **Development** | Next.js · React · TypeScript · Supabase (PostgreSQL) · Bootstrap · Android (Kotlin) |
 | **Languages & Tools** | Python · Java · Git · GitHub |
-
-### GitHub stats
 
 <p align="center">
   <img width="49%" alt="GitHub stats" src="./profile/stats.svg" />
