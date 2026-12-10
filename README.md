@@ -4,7 +4,7 @@
 
 <div align="center">
 
-| [💬 Discord](https://discord.com/users/581084204293554197) | [🏨 RedDoorz Live Demo](https://reddoorz-next.vercel.app) |
+| [💬 Discord](https://discord.com/users/581084204293554197) | [🏨 RedDoorz Live](https://reddoorz-next.vercel.app) |
 | :---: | :---: |
 
 </div>
