@@ -4,8 +4,8 @@
 
 <div align="center">
 
-| [✉️ Email](mailto:cabilladanielvincent@gmail.com) | [💬 Discord](https://discord.com/users/581084204293554197) | [🏨 RedDoorz Live Demo](https://reddoorz-next.vercel.app) |
-| :---: | :---: | :---: |
+| [💬 Discord](https://discord.com/users/581084204293554197) | [🏨 RedDoorz Live Demo](https://reddoorz-next.vercel.app) |
+| :---: | :---: |
 
 </div>
 

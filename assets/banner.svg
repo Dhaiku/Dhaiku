@@ -32,8 +32,6 @@
   <g class="mono" font-size="14" fill="#c9d1d9">
     <circle cx="62" cy="257" r="4" fill="#00B4FF"/>
     <text x="74" y="262">github.com/Dhaiku</text>
-    <circle cx="256" cy="257" r="4" fill="#00B4FF"/>
-    <text x="268" y="262">cabilladanielvincent@gmail.com</text>
   </g>
 
   <!-- right: small network topology -->
