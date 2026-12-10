@@ -48,7 +48,7 @@
 
 <p align="center">
   <img width="49%" alt="GitHub stats" src="./profile/stats.svg" />
-  <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Dhaiku&card_width=467&card_height=170&hide_border=true&background=161b22&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" />
+  <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Dhaiku&card_width=467&card_height=171&hide_border=true&background=161b22&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" />
 </p>
 
 <sub><i>Still learning. Still building.</i></sub>
