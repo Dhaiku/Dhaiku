@@ -47,7 +47,7 @@
 ### GitHub stats
 
 <p>
-  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Dhaiku&show_icons=true&hide_border=true&bg_color=161b22&title_color=00B4FF&icon_color=00B4FF&text_color=c9d1d9" />
+  <img height="160" alt="GitHub stats" src="./profile/stats.svg" />
   <img height="160" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Dhaiku&hide_border=true&background=161b22&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" />
 </p>
 
