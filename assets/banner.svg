@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Daniel Vincent Cabilla - IT Student and Developer">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; }
+    .link { stroke: #1f6f99; stroke-width: 2; fill: none; }
+    .node { fill: #0d1117; stroke: #00B4FF; stroke-width: 2; }
+    .lbl  { fill: #8b949e; font-size: 11px; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- card -->
+  <rect x="1" y="1" width="998" height="298" rx="14" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="1" y="40" width="5" height="220" rx="2" fill="#00B4FF"/>
+
+  <!-- left: identity -->
+  <text x="56" y="62" class="mono" font-size="16" fill="#00B4FF">~/dhaiku $ whoami<tspan class="cursor"> _</tspan></text>
+  <text x="56" y="120" class="sans" font-size="44" font-weight="700" fill="#ffffff">IT Student &amp; Developer</text>
+  <text x="56" y="154" class="sans" font-size="20" fill="#8b949e">Daniel Vincent Cabilla</text>
+
+  <!-- tags -->
+  <g class="sans" font-size="14" fill="#c9d1d9" text-anchor="middle">
+    <rect x="56"  y="178" width="112" height="30" rx="15" fill="#00B4FF" fill-opacity="0.08" stroke="#00B4FF" stroke-opacity="0.45"/>
+    <text x="112" y="198">Networking</text>
+    <rect x="178" y="178" width="132" height="30" rx="15" fill="#00B4FF" fill-opacity="0.08" stroke="#00B4FF" stroke-opacity="0.45"/>
+    <text x="244" y="198">Cybersecurity</text>
+    <rect x="320" y="178" width="140" height="30" rx="15" fill="#00B4FF" fill-opacity="0.08" stroke="#00B4FF" stroke-opacity="0.45"/>
+    <text x="390" y="198">Full-Stack Web</text>
+  </g>
+
+  <!-- contacts -->
+  <g class="mono" font-size="14" fill="#c9d1d9">
+    <circle cx="62" cy="257" r="4" fill="#00B4FF"/>
+    <text x="74" y="262">github.com/Dhaiku</text>
+    <circle cx="256" cy="257" r="4" fill="#00B4FF"/>
+    <text x="268" y="262">cabilladanielvincent@gmail.com</text>
+  </g>
+
+  <!-- right: small network topology -->
+  <g>
+    <path class="link" d="M830,80 L760,160 M830,80 L900,160 M760,160 L720,232 M760,160 L800,232 M900,160 L870,232 M900,160 L940,232"/>
+
+    <!-- router -->
+    <circle class="node" cx="830" cy="80" r="20"/>
+    <path d="M820,80 h20 M830,70 v20" stroke="#00B4FF" stroke-width="2"/>
+    <circle cx="830" cy="80" r="20" fill="none" stroke="#00B4FF" stroke-opacity="0.5">
+      <animate attributeName="r" values="20;34" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.5;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="862" y="70" class="mono lbl">R1</text>
+
+    <!-- switches -->
+    <rect class="node" x="740" y="150" width="40" height="20" rx="4"/>
+    <rect class="node" x="880" y="150" width="40" height="20" rx="4"/>
+    <text x="704" y="164" class="mono lbl">SW1</text>
+    <text x="928" y="164" class="mono lbl">SW2</text>
+
+    <!-- hosts -->
+    <rect class="node" x="709" y="226" width="22" height="15" rx="2"/>
+    <rect class="node" x="789" y="226" width="22" height="15" rx="2"/>
+    <rect class="node" x="859" y="226" width="22" height="15" rx="2"/>
+    <rect class="node" x="929" y="226" width="22" height="15" rx="2"/>
+
+    <text x="760" y="268" class="mono lbl" text-anchor="middle">VLAN 10</text>
+    <text x="905" y="268" class="mono lbl" text-anchor="middle">VLAN 20</text>
+
+    <!-- packet travelling host -> router -> host -->
+    <circle r="4" fill="#00B4FF">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M720,232 L760,160 L830,80 L900,160 L940,232"/>
+    </circle>
+    <circle r="3" fill="#ffffff" fill-opacity="0.8">
+      <animateMotion dur="4s" begin="-2s" repeatCount="indefinite" path="M870,232 L900,160 L830,80 L760,160 L800,232"/>
+    </circle>
+  </g>
+</svg>

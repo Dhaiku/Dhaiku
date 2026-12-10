@@ -1,119 +1,54 @@
-<div align="center">
-
-<img width="100%" alt="Hi, I'm Dhaiku" src="https://capsule-render.vercel.app/api?type=venom&height=300&text=Hi%20,%20I'm%20Dhaiku&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=50&color=0:001F54,25:034078,50:1282A2,75:00A6FB,100:00B4FF"/>
-
-<a href="https://github.com/Dhaiku">
-  <img alt="Typing animation" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=00BFFF&center=true&vCenter=true&width=800&height=70&lines=Learning+to+do+better.;Improving+one+step+at+a+time.;Adapting+to+new+technologies.;Building+skills+through+experience.;Still+learning.+Still+creating." />
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-<img width="60%" height="2" alt="divider" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001F54,100:00B4FF"/>
-</div>
-
-<br>
-
-<h2 align="center">About Me</h2>
+<p align="center">
+  <img src="./assets/banner.svg" alt="Daniel Vincent Cabilla — IT Student & Developer" width="100%">
+</p>
 
 <div align="center">
 
-```yaml
-Currently Exploring:
-  - Networking
-  - Database Systems
-  - Creative Web Experiences
-
-Goal:
-  - Keep improving one commit at a time
-```
+| [✉️ Email](mailto:cabilladanielvincent@gmail.com) | [💬 Discord](https://discord.com/users/581084204293554197) | [🏨 RedDoorz Live Demo](https://reddoorz-next.vercel.app) |
+| :---: | :---: | :---: |
 
 </div>
 
-<br>
+### About me
 
-<div align="center">
-<img width="60%" height="2" alt="divider" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001F54,100:00B4FF"/>
-</div>
+- BS Information Technology student at **University of Cebu — Banilad** · Dean's Lister (2023–2026)
+- Into networking: Cisco routing & switching, VLANs, IP addressing and subnetting
+- Learning cybersecurity through CTF challenges and Kali Linux
+- Currently the project manager of **Scitura**, our capstone — an AI-assisted, gamified learning platform for chemical reactions
+- Based in Cebu City, Philippines 🇵🇭
 
-<br>
+### Featured project
 
-<h2 align="center">Connect With Me</h2>
+**[RedDoorz](https://reddoorz-next.vercel.app)** — a full-stack booking web app<br>
+`Next.js 16` `React 19` `TypeScript` `Supabase` `Bootstrap 5`
 
-<div align="center">
+- Next.js App Router with server components, server actions and middleware route protection
+- Supabase Auth + Row-Level Security, with `SECURITY DEFINER` RPCs that handle booking validation, payment states and double-booking prevention server-side
+- Zod validation on every form and server action
 
-<a href="https://discord.com/users/581084204293554197" target="_blank">
-  <img alt="Discord" src="https://img.shields.io/badge/Discord-001F54?style=for-the-badge&logo=discord&logoColor=00BFFF"/>
-</a>
+### Highlights
 
-</div>
+- 🥉 **3rd Place, Networking** — 12th UC ICT Congress 2026
+- HackForGov5 Regional Competition — DICT Region VII, 2026
+- Packet Capture: Beneath the Network CTF — CyberPH, 2026
+- Java Quiz — ICT Congress 2025
 
-<br>
+### Tech stack
 
-<div align="center">
-<img width="60%" height="2" alt="divider" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001F54,100:00B4FF"/>
-</div>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,supabase,postgres,bootstrap,kotlin,python,java,git,github,linux&theme=dark" alt="Tech stack" />
 
-<br>
+| | |
+| --- | --- |
+| **Networking** | Cisco routers & switches · VLANs · Subnetting · Packet Tracer |
+| **Security** | CTFs · Kali Linux · Network traffic analysis |
+| **Development** | Next.js · React · TypeScript · Supabase (PostgreSQL) · Bootstrap · Android (Kotlin) |
+| **Languages & Tools** | Python · Java · Git · GitHub |
 
-<h2 align="center">Techstack</h2>
+### GitHub stats
 
-<div align="center">
+<p>
+  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Dhaiku&show_icons=true&hide_border=true&bg_color=161b22&title_color=00B4FF&icon_color=00B4FF&text_color=c9d1d9" />
+  <img height="160" alt="GitHub streak" src="https://streak-stats.demolab.com?user=Dhaiku&hide_border=true&background=161b22&ring=00B4FF&fire=00B4FF&currStreakLabel=00B4FF&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" />
+</p>
 
-<img alt="Tech stack" src="https://skillicons.dev/icons?i=cs,java,javascript,python,php,nodejs,react,mongodb,mysql,html,css&theme=dark" />
-
-</div>
-
-<br>
-
-<div align="center">
-<img width="60%" height="2" alt="divider" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001F54,100:00B4FF"/>
-</div>
-
-<br>
-
-<h2 align="center">GitHub Streak</h2>
-
-<div align="center">
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Dhaiku&theme=tokyonight&hide_border=true&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF"/>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dhaiku/Dhaiku/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dhaiku/Dhaiku/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Dhaiku/Dhaiku/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
-<br>
-
-<div align="center">
-<img width="60%" height="2" alt="divider" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:001F54,100:00B4FF"/>
-</div>
-
-<br>
-
-<h2 align="center">Quotes</h2>
-
-<div align="center">
-
-<img alt="Random quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=Dhaiku&label=PROFILE+VIEWS&color=00BFFF&style=for-the-badge"/>
-
-<br><br>
-
-<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:001F54,25:034078,50:1282A2,75:00A6FB,100:00B4FF&height=120&section=footer"/>
-
-</div>
+<sub><i>Still learning. Still building.</i></sub>
